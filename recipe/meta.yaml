@@ -1,4 +1,4 @@
-{% set version = "0.1.4" %}
+{% set version = "0.1.5" %}
 
 package:
   name: python-metatomic-ase
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/m/metatomic-ase/metatomic_ase-{{ version }}.tar.gz
-  sha256: e6a2b021cb0c3fe5879542f2e78f82319300c012e11f8da03a666cbde090bdae
+  sha256: 9413ec26ceb23ed16da3b1a8ba1cbd49bfdf80092fb9a1b671161650bf0e388e
 
 build:
   noarch: python
@@ -22,7 +22,7 @@ requirements:
   run:
     - python >={{ python_min }}
     - python-vesin >=0.6.0,<0.7
-    - python-metatomic-torch >=0.1.12,<0.2
+    - python-metatomic-torch >=0.1.20,<0.2
     - ase >=3.25
 
 test:
